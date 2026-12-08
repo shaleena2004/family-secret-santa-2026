@@ -1,0 +1,97 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+}
+
+@layer utilities {
+  .festive-card {
+    @apply bg-cream-50/95 backdrop-blur-md border border-champagne-200/80 shadow-festive rounded-2xl;
+  }
+
+  .festive-card-dark {
+    @apply bg-forest-900/95 text-cream-50 border border-champagne-400/30 shadow-festive rounded-2xl;
+  }
+
+  .gold-shimmer-border {
+    background: linear-gradient(135deg, rgba(212, 163, 65, 0.35), rgba(255, 254, 251, 0.9), rgba(212, 163, 65, 0.35));
+  }
+
+  .festive-ribbon {
+    background: repeating-linear-gradient(
+      -45deg,
+      #a31b2d,
+      #a31b2d 10px,
+      #164f3c 10px,
+      #164f3c 20px,
+      #d4a341 20px,
+      #d4a341 24px
+    );
+  }
+
+  .tartan-border {
+    background-color: #0b2b21;
+    background-image:
+      repeating-linear-gradient(
+        90deg,
+        rgba(163, 27, 45, 0.55) 0px,
+        rgba(163, 27, 45, 0.55) 14px,
+        transparent 14px,
+        transparent 28px,
+        rgba(212, 163, 65, 0.45) 28px,
+        rgba(212, 163, 65, 0.45) 31px,
+        transparent 31px,
+        transparent 44px
+      ),
+      repeating-linear-gradient(
+        0deg,
+        rgba(163, 27, 45, 0.45) 0px,
+        rgba(163, 27, 45, 0.45) 10px,
+        transparent 10px,
+        transparent 22px
+      );
+  }
+}
+
+@keyframes christmasTwinkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+.christmas-twinkle {
+  animation: christmasTwinkle 2.2s ease-in-out infinite;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #faf6ee;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #d4c4a8;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b89f74;
+}
